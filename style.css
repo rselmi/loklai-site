@@ -40,6 +40,19 @@ header {
     /* border-bottom: 1px solid var(--border); /* Linha divisória fina */
 }
 
+header nav.lang-switch {
+    position:absolute;
+    right:2rem;
+    top:1.5rem;
+    font-size:0.9rem;
+}
+
+header nav.menu {
+    color: white;
+    top: 1.5rem;
+    font-size: 1.2rem;
+}
+
 /* --- CORREÇÃO: LOGO TIPOGRÁFICO --- */
 .logo {
     font-family: 'Inter', sans-serif;
