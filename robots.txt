@@ -1,7 +1,23 @@
-# As a condition of accessing this website, you agree to these content signals:
-# search = build a search index
-# ai-train = train AI models
 User-agent: *
-Content-Signal: search=yes, ai-train=no
 Allow: /
+
+# AI crawlers allowed
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
 Sitemap: https://loklai.com/sitemap.xml
